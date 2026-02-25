@@ -1,0 +1,18 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.Mesh"
+type="Mesh"
+uid="uid://do617hbr7dkwe"
+path="res://.godot/imported/UI Volume.vox-1cb37bf40d7b1cd5ecf6604be511bc7f.mesh"
+
+[deps]
+
+source_file="res://models/ui/UI Volume.vox"
+dest_files=["res://.godot/imported/UI Volume.vox-1cb37bf40d7b1cd5ecf6604be511bc7f.mesh"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false
+FirstKeyframeOnly=true

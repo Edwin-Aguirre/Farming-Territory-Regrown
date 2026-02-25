@@ -1,0 +1,117 @@
+[gd_scene load_steps=11 format=3 uid="uid://bjuf2kqdbc3me"]
+
+[ext_resource type="Script" uid="uid://c12653rccwbrl" path="res://scenes/loading_screen/loading_screen.gd" id="1_u2jrd"]
+[ext_resource type="Texture2D" uid="uid://cjrkq514un4aq" path="res://sprites/Farming.png" id="2_53rj4"]
+[ext_resource type="Shader" uid="uid://bbiei2pqtd02g" path="res://scenes/loading_screen/loading_screen.gdshader" id="2_a8kcw"]
+[ext_resource type="Shader" uid="uid://d1j7sq7klemdk" path="res://shaders/shadow.gdshader" id="3_u2jrd"]
+[ext_resource type="Texture2D" uid="uid://bcvk8apuyysnk" path="res://sprites/Territory.png" id="3_uidx2"]
+[ext_resource type="FontFile" uid="uid://b3mldenomxyxw" path="res://fonts/Kenney Mini.ttf" id="6_gardl"]
+[ext_resource type="Texture2D" uid="uid://cspxq4namn3hk" path="res://sprites/Regrown.png" id="6_vqw5v"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uidx2"]
+shader = ExtResource("2_a8kcw")
+shader_parameter/block_size = 0.25000000861512
+shader_parameter/time_scale = 0.50000002375
+shader_parameter/color_a = Color(0.6, 0.8, 1, 1)
+shader_parameter/color_b = Color(0.4, 0.6, 0.9, 1)
+shader_parameter/rect_size = Vector2(1920, 1080)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_u2jrd"]
+shader = ExtResource("3_u2jrd")
+shader_parameter/drop_shadow_color = Color(0, 0, 0, 0.5)
+shader_parameter/shadow_offset = Vector2(0.01, 0.02)
+
+[sub_resource type="LabelSettings" id="LabelSettings_vqw5v"]
+font = ExtResource("6_gardl")
+font_size = 50
+shadow_color = Color(0, 0, 0, 0.5019608)
+shadow_offset = Vector2(3, 3)
+
+[node name="LoadingScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1920.0
+offset_bottom = -1080.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+script = ExtResource("1_u2jrd")
+tips = Array[String](["Tip: Crops only earn money once they’re fully grown. Plan your timing carefully!", "Tip: Faster-growing vegetables can help you get an early advantage.", "Tip: Don’t underestimate slow crops, their payouts can be worth the wait.", "Tip: Harvest crops as soon as they’re ready to free up space for new ones.", "Tip: Keep an eye on your opponent’s farm, they might be aiming for the same plots as you!", "Tip: Animals increase your crop profits. Invest early to see long-term gains.", "Tip: The right animal at the right time can double your income!", "Tip: Expensive animals may take longer to pay off, but their multipliers are huge.", "Tip: Balance your spending between land, crops, and animals for the best results.", "Tip: Don’t spend all your money on animals too soon. You’ll need funds for expansion", "Tip: The center plots are cheaper, but expanding outward gives more room to grow.", "Tip: Each new layer of land costs more, make sure your income can keep up.", "Tip: Control more plots than your opponent to secure a long-term lead.", "Tip: Try saving before buying outer plots, they can be expensive but rewarding.", "Tip: Timing your harvests can make or break your strategy.", "Tip: Mix fast and slow-growing crops for steady and big payoffs.", "Tip: If your opponent goes for animals early, rush land ownership to pressure them.", "Tip: Keep an eye on your opponent’s growth cycle to predict their next move.", "Tip: Sometimes it’s smarter to replant than to wait for a big payout.", "Tip: Short growth cycles help you stay active. Don’t let your farm sit idle!", "Tip: Farming is war... but with vegetables!", "Tip: A well-timed harvest can turn the game around.", "Tip: Try different crop combinations to discover your own winning strategy.", "Tip: The best farmers know when to grow, when to sell, and when to expand.", "Tip: Remember, the soil never sleeps, and neither should your strategy!"])
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Background" type="ColorRect" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_uidx2")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+metadata/_edit_use_anchors_ = true
+
+[node name="Farming" type="TextureRect" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_u2jrd")
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -420.0
+offset_top = -456.0
+offset_right = 188.0
+offset_bottom = -47.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_53rj4")
+
+[node name="Territory" type="TextureRect" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_u2jrd")
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -445.0
+offset_top = -356.0
+offset_right = 283.0
+offset_bottom = 113.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_uidx2")
+
+[node name="Regrown" type="TextureRect" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_u2jrd")
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -420.0
+offset_top = -231.0
+offset_right = 188.0
+offset_bottom = 178.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("6_vqw5v")
+
+[node name="TipsLabel" type="Label" parent="CanvasLayer"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 100.0
+offset_top = -230.0
+offset_right = 1300.0
+offset_bottom = -30.001465
+grow_vertical = 0
+text = "Tip: Crops only earn money once they’re fully grown — plan your timing carefully!"
+label_settings = SubResource("LabelSettings_vqw5v")
+autowrap_mode = 2

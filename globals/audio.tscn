@@ -1,0 +1,36 @@
+[gd_scene load_steps=3 format=3 uid="uid://6jdteuvac3f7"]
+
+[ext_resource type="Script" uid="uid://b2c30tbks04pi" path="res://globals/audio.gd" id="1_txo27"]
+[ext_resource type="AudioStream" uid="uid://o4crvy71xs7s" path="res://audio/Monplaisir - Soundtrack.mp3" id="2_pwspk"]
+
+[node name="Audio" type="Node"]
+process_mode = 3
+script = ExtResource("1_txo27")
+
+[node name="MusicPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_pwspk")
+autoplay = true
+bus = &"Music"
+
+[node name="SFXPool" type="Node" parent="."]
+
+[node name="SFXPlayer" type="AudioStreamPlayer" parent="SFXPool"]
+bus = &"SFX"
+
+[node name="SFXPlayer2" type="AudioStreamPlayer" parent="SFXPool"]
+bus = &"SFX"
+
+[node name="SFXPlayer3" type="AudioStreamPlayer" parent="SFXPool"]
+bus = &"SFX"
+
+[node name="SFXPlayer4" type="AudioStreamPlayer" parent="SFXPool"]
+bus = &"SFX"
+
+[node name="SFXPlayer5" type="AudioStreamPlayer" parent="SFXPool"]
+bus = &"SFX"
+
+[node name="SFXPlayer6" type="AudioStreamPlayer" parent="SFXPool"]
+bus = &"SFX"
+
+[node name="SFXPlayer7" type="AudioStreamPlayer" parent="SFXPool"]
+bus = &"SFX"

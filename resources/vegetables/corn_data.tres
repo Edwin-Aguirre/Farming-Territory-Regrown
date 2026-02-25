@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="VegetableData" load_steps=3 format=3 uid="uid://3usrd6vlcu8a"]
+
+[ext_resource type="PackedScene" uid="uid://btwbxup71njev" path="res://scenes/vegetables/corn.tscn" id="1_eoqhm"]
+[ext_resource type="Script" uid="uid://bix51r2ylc70a" path="res://resources/vegetable_data.gd" id="1_wecj3"]
+
+[resource]
+script = ExtResource("1_wecj3")
+name = "Corn"
+packed_scene = ExtResource("1_eoqhm")
+grow_time = 14
+buy_amount = 10
+worth_amount = 30
+description = "Corn
+
+Time: 10 sec
+Cost: $10 
+Worth: $20"
+metadata/_custom_type_script = "uid://bix51r2ylc70a"

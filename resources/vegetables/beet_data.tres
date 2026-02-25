@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="VegetableData" load_steps=3 format=3 uid="uid://cbkb2wpp3ixl7"]
+
+[ext_resource type="PackedScene" uid="uid://dtyk2knmd6rkl" path="res://scenes/vegetables/beet.tscn" id="1_tiwv6"]
+[ext_resource type="Script" uid="uid://bix51r2ylc70a" path="res://resources/vegetable_data.gd" id="2_s83ji"]
+
+[resource]
+script = ExtResource("2_s83ji")
+name = "Beet"
+packed_scene = ExtResource("1_tiwv6")
+grow_time = 4
+buy_amount = 1
+worth_amount = 2
+description = "Beet
+
+Time: 3 sec
+Buy Price: $1 
+Sell Price: $2 "
+metadata/_custom_type_script = "uid://bix51r2ylc70a"

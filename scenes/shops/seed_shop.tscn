@@ -1,0 +1,39 @@
+[gd_scene load_steps=8 format=3 uid="uid://b5u4xmbkmrq7l"]
+
+[ext_resource type="PackedScene" uid="uid://5f72lu1ge6t5" path="res://scenes/plots/seed_plot.tscn" id="1_r73g0"]
+[ext_resource type="PackedScene" uid="uid://crl8vp7bt41jx" path="res://scenes/selector/selector.tscn" id="2_1phsl"]
+[ext_resource type="Resource" uid="uid://cbkb2wpp3ixl7" path="res://resources/vegetables/beet_data.tres" id="2_r73g0"]
+[ext_resource type="Resource" uid="uid://bpqtrhrfq2a11" path="res://resources/vegetables/cabbage_data.tres" id="3_kat6u"]
+[ext_resource type="Resource" uid="uid://of217n6dtd6f" path="res://resources/vegetables/carrot_data.tres" id="4_3lhc5"]
+[ext_resource type="Resource" uid="uid://dji38dp5av7s8" path="res://resources/vegetables/redpepper_data.tres" id="5_1m1h1"]
+[ext_resource type="Resource" uid="uid://3usrd6vlcu8a" path="res://resources/vegetables/corn_data.tres" id="6_n64n5"]
+
+[node name="SeedShop" type="Node3D"]
+
+[node name="BeetSeedPlot" parent="." groups=["Beet"] instance=ExtResource("1_r73g0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+vegetable_seed = "Beet"
+veg_data = ExtResource("2_r73g0")
+
+[node name="CabbageSeedPlot" parent="." groups=["Cabbage"] instance=ExtResource("1_r73g0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+vegetable_seed = "Cabbage"
+veg_data = ExtResource("3_kat6u")
+
+[node name="CarrotSeedPlot" parent="." groups=["Carrot"] instance=ExtResource("1_r73g0")]
+vegetable_seed = "Carrot"
+veg_data = ExtResource("4_3lhc5")
+
+[node name="RedPepperSeedPlot" parent="." groups=["RedPepper"] instance=ExtResource("1_r73g0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+vegetable_seed = "Red Pepper"
+veg_data = ExtResource("5_1m1h1")
+
+[node name="CornSeedPlot" parent="." groups=["Corn"] instance=ExtResource("1_r73g0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+vegetable_seed = "Corn"
+veg_data = ExtResource("6_n64n5")
+
+[node name="Selector" parent="." instance=ExtResource("2_1phsl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -2)
+selector = "Seed Shop"

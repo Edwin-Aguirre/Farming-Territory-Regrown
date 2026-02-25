@@ -1,0 +1,18 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.Mesh"
+type="Mesh"
+uid="uid://cpxowto6lbkej"
+path="res://.godot/imported/UI Panel.vox-2390a6ab50b0f455cda4f7448a2a5556.mesh"
+
+[deps]
+
+source_file="res://models/ui/UI Panel.vox"
+dest_files=["res://.godot/imported/UI Panel.vox-2390a6ab50b0f455cda4f7448a2a5556.mesh"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false
+FirstKeyframeOnly=true

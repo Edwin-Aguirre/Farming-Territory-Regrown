@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="VegetableData" load_steps=3 format=3 uid="uid://dji38dp5av7s8"]
+
+[ext_resource type="PackedScene" uid="uid://ccbp2ui8oq3g3" path="res://scenes/vegetables/red_pepper.tscn" id="1_bi7k7"]
+[ext_resource type="Script" uid="uid://bix51r2ylc70a" path="res://resources/vegetable_data.gd" id="1_kowi1"]
+
+[resource]
+script = ExtResource("1_kowi1")
+name = "Red Pepper"
+packed_scene = ExtResource("1_bi7k7")
+grow_time = 10
+buy_amount = 7
+worth_amount = 18
+description = "Red Pepper
+
+Time: 7 sec
+Cost: $7 
+Worth: $14 "
+metadata/_custom_type_script = "uid://bix51r2ylc70a"

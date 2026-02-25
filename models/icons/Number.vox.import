@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://cmcwqjvjf0uj1"
+path="res://.godot/imported/Number.vox-379790c9a08732fc101fa4445c68d77e.meshlib"
+
+[deps]
+
+source_file="res://models/icons/Number.vox"
+dest_files=["res://.godot/imported/Number.vox-379790c9a08732fc101fa4445c68d77e.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://de52ffhwnsim7"
+path="res://.godot/imported/Seed.vox-d1086d9748c2c5d3f9145c945e95e16b.meshlib"
+
+[deps]
+
+source_file="res://models/icons/Seed.vox"
+dest_files=["res://.godot/imported/Seed.vox-d1086d9748c2c5d3f9145c945e95e16b.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

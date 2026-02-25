@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://hf7ejct5yk1s"
+path="res://.godot/imported/Cabbage.vox-6706246e21c1c340e040aec557244211.meshlib"
+
+[deps]
+
+source_file="res://models/vegetables/Cabbage.vox"
+dest_files=["res://.godot/imported/Cabbage.vox-6706246e21c1c340e040aec557244211.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

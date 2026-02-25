@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AnimalData" load_steps=4 format=3 uid="uid://dik8p5prcmr3h"]
+
+[ext_resource type="ArrayMesh" uid="uid://ril600s7b6fu" path="res://models/animals/Horse.vox" id="1_6swop"]
+[ext_resource type="PackedScene" uid="uid://gag04hw066jg" path="res://scenes/animals/horse.tscn" id="1_lecqo"]
+[ext_resource type="Script" uid="uid://bxuh7rgq1d4jc" path="res://resources/animal_data.gd" id="2_6swop"]
+
+[resource]
+script = ExtResource("2_6swop")
+name = "Horse"
+mesh = ExtResource("1_6swop")
+position = Vector3(0.102, 0, 0)
+scale = Vector3(1, 1, 1)
+packed_scene = ExtResource("1_lecqo")
+buy_amount = 5000
+buy_limit = 1
+multiplier = 6
+description = "Horse
+
+Cost: $5000
+
+6x Multiplier"
+metadata/_custom_type_script = "uid://bxuh7rgq1d4jc"

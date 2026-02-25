@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="VegetableData" load_steps=3 format=3 uid="uid://g2aqqkwgd0xq"]
+
+[ext_resource type="Script" uid="uid://bix51r2ylc70a" path="res://resources/vegetable_data.gd" id="1_xyn6t"]
+[ext_resource type="PackedScene" uid="uid://dg5gj86mh4srg" path="res://scenes/plots/empty_plot.tscn" id="1_y6o4o"]
+
+[resource]
+script = ExtResource("1_xyn6t")
+name = "Empty Plot"
+packed_scene = ExtResource("1_y6o4o")
+grow_time = 0
+buy_amount = 0
+worth_amount = 0
+metadata/_custom_type_script = "uid://bix51r2ylc70a"

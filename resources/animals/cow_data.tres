@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AnimalData" load_steps=4 format=3 uid="uid://bl1mkmf1te48u"]
+
+[ext_resource type="ArrayMesh" uid="uid://cuxrcoqjo3rk8" path="res://models/animals/Cow.vox" id="1_1jv2t"]
+[ext_resource type="Script" uid="uid://bxuh7rgq1d4jc" path="res://resources/animal_data.gd" id="1_3v0t5"]
+[ext_resource type="PackedScene" uid="uid://b2o0u1tb0rngp" path="res://scenes/animals/cow.tscn" id="2_xex1g"]
+
+[resource]
+script = ExtResource("1_3v0t5")
+name = "Cow"
+mesh = ExtResource("1_1jv2t")
+position = Vector3(0.095, 0, 0)
+scale = Vector3(0.9, 0.9, 0.9)
+packed_scene = ExtResource("2_xex1g")
+buy_amount = 100
+buy_limit = 1
+multiplier = 2
+description = "Cow
+
+Buy Price: $100
+
+2x Multiplier"
+metadata/_custom_type_script = "uid://bxuh7rgq1d4jc"

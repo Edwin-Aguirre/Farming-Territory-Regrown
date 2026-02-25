@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3 uid="uid://d217f4sy6pa0j"]
+
+[ext_resource type="PackedScene" uid="uid://cxh2dhxtuc4ny" path="res://scenes/ui/controls/controls.tscn" id="1_3jjbv"]
+[ext_resource type="Script" uid="uid://fq3tcbimjnp1" path="res://scenes/ui/controls/controls_panel.gd" id="1_m6aay"]
+
+[node name="Controls Panel" type="Node3D"]
+visible = false
+script = ExtResource("1_m6aay")
+
+[node name="Player 1 Controls" parent="." instance=ExtResource("1_3jjbv")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -6.5, 0, 0)
+select_player = "Player 1"
+player_input = "Keyboard"
+panel_color = Color(0, 0.596078, 0.862745, 1)
+
+[node name="Player 2 Controls" parent="." instance=ExtResource("1_3jjbv")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 6.5, 0, 0)
+select_player = "Player 2"
+player_input = "Keyboard"
+panel_color = Color(0.960784, 0.333333, 0.364706, 1)
+
+[node name="Controller Controls" parent="." instance=ExtResource("1_3jjbv")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
+visible = false
+select_player = "Player 1"
+player_input = "Controller"
+
+[node name="Controller Controls2" parent="." instance=ExtResource("1_3jjbv")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
+visible = false
+select_player = "Player 2"
+player_input = "Controller"

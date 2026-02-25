@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bn3stubdtdhqo"]
+
+[ext_resource type="Script" uid="uid://6kasv7rd5c2g" path="res://scenes/grid_spawner/grid_spawner.gd" id="1_hkuco"]
+
+[node name="GridSpawner" type="Node3D"]
+script = ExtResource("1_hkuco")

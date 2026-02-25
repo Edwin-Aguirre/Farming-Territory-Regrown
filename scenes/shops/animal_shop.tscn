@@ -1,0 +1,34 @@
+[gd_scene load_steps=8 format=3 uid="uid://dgq0tfa8j6iac"]
+
+[ext_resource type="PackedScene" uid="uid://dl0t4m3d22eol" path="res://scenes/plots/animal_plot.tscn" id="1_ase83"]
+[ext_resource type="Resource" uid="uid://bl1mkmf1te48u" path="res://resources/animals/cow_data.tres" id="2_sfwcy"]
+[ext_resource type="Resource" uid="uid://c2hig63orqw6r" path="res://resources/animals/sheep_data.tres" id="3_omwi4"]
+[ext_resource type="Resource" uid="uid://d24q851haxrxq" path="res://resources/animals/chicken_data.tres" id="4_8vmi2"]
+[ext_resource type="Resource" uid="uid://pm3rge76v0xv" path="res://resources/animals/pig_data.tres" id="5_e6681"]
+[ext_resource type="Resource" uid="uid://dik8p5prcmr3h" path="res://resources/animals/horse_data.tres" id="6_0t884"]
+[ext_resource type="PackedScene" uid="uid://crl8vp7bt41jx" path="res://scenes/selector/selector.tscn" id="10_e6681"]
+
+[node name="AnimalShop" type="Node3D"]
+
+[node name="CowPlot" parent="." instance=ExtResource("1_ase83")]
+animal_data = ExtResource("2_sfwcy")
+
+[node name="SheepPlot" parent="." instance=ExtResource("1_ase83")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
+animal_data = ExtResource("3_omwi4")
+
+[node name="ChickenPlot" parent="." instance=ExtResource("1_ase83")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+animal_data = ExtResource("4_8vmi2")
+
+[node name="PigPlot" parent="." instance=ExtResource("1_ase83")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 0)
+animal_data = ExtResource("5_e6681")
+
+[node name="HorsePlot" parent="." instance=ExtResource("1_ase83")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+animal_data = ExtResource("6_0t884")
+
+[node name="Selector" parent="." instance=ExtResource("10_e6681")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+selector = "Animal Shop"

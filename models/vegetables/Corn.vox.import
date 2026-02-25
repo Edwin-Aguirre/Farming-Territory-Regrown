@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://dodl17xmpo5q7"
+path="res://.godot/imported/Corn.vox-f052cba440a86b0347fdd9ca3a5355dd.meshlib"
+
+[deps]
+
+source_file="res://models/vegetables/Corn.vox"
+dest_files=["res://.godot/imported/Corn.vox-f052cba440a86b0347fdd9ca3a5355dd.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

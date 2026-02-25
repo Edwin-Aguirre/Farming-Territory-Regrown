@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://cpk3qwbvmll6b"
+path="res://.godot/imported/Ground.vox-c45cb9909d25f5e91b64470784d21a40.meshlib"
+
+[deps]
+
+source_file="res://models/land/Ground.vox"
+dest_files=["res://.godot/imported/Ground.vox-c45cb9909d25f5e91b64470784d21a40.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

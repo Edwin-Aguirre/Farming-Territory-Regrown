@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="VegetableData" load_steps=3 format=3 uid="uid://of217n6dtd6f"]
+
+[ext_resource type="PackedScene" uid="uid://0nthv0k6vsvd" path="res://scenes/vegetables/carrot.tscn" id="1_2qihw"]
+[ext_resource type="Script" uid="uid://bix51r2ylc70a" path="res://resources/vegetable_data.gd" id="1_hcf1g"]
+
+[resource]
+script = ExtResource("1_hcf1g")
+name = "Carrot"
+packed_scene = ExtResource("1_2qihw")
+grow_time = 8
+buy_amount = 5
+worth_amount = 12
+description = "Carrot
+
+Time: 4 sec
+Cost: $5 
+Worth: $10 "
+metadata/_custom_type_script = "uid://bix51r2ylc70a"

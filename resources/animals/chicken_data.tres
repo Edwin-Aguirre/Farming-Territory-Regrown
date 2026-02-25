@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AnimalData" load_steps=4 format=3 uid="uid://d24q851haxrxq"]
+
+[ext_resource type="ArrayMesh" uid="uid://cvq0jpl81i1hl" path="res://models/animals/Chicken.vox" id="1_otr3j"]
+[ext_resource type="PackedScene" uid="uid://lgqq7a2fqdoh" path="res://scenes/animals/chicken.tscn" id="2_do7lh"]
+[ext_resource type="Script" uid="uid://bxuh7rgq1d4jc" path="res://resources/animal_data.gd" id="2_otr3j"]
+
+[resource]
+script = ExtResource("2_otr3j")
+name = "Chicken"
+mesh = ExtResource("1_otr3j")
+position = Vector3(0.075, 0, 0)
+scale = Vector3(0.5, 0.5, 0.5)
+packed_scene = ExtResource("2_do7lh")
+buy_amount = 1000
+buy_limit = 1
+multiplier = 4
+description = "Chicken
+
+Cost: $1000
+
+4x Multiplier"
+metadata/_custom_type_script = "uid://bxuh7rgq1d4jc"

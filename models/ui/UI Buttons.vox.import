@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://bfv00j3ylai22"
+path="res://.godot/imported/UI Buttons.vox-ae600f5362b7e52a1c1c25c88f418db1.meshlib"
+
+[deps]
+
+source_file="res://models/ui/UI Buttons.vox"
+dest_files=["res://.godot/imported/UI Buttons.vox-ae600f5362b7e52a1c1c25c88f418db1.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://d2l5y7vo54lsl"
+path="res://.godot/imported/Player Icon.vox-08ca057da1274924f7a290fb7aff5bcd.meshlib"
+
+[deps]
+
+source_file="res://models/icons/Player Icon.vox"
+dest_files=["res://.godot/imported/Player Icon.vox-08ca057da1274924f7a290fb7aff5bcd.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

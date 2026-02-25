@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AnimalData" load_steps=4 format=3 uid="uid://c2hig63orqw6r"]
+
+[ext_resource type="ArrayMesh" uid="uid://bxvbntjbwc1so" path="res://models/animals/Sheep.vox" id="1_tdnmh"]
+[ext_resource type="PackedScene" uid="uid://ck3mu8mnikkv4" path="res://scenes/animals/sheep.tscn" id="2_hfta6"]
+[ext_resource type="Script" uid="uid://bxuh7rgq1d4jc" path="res://resources/animal_data.gd" id="2_tdnmh"]
+
+[resource]
+script = ExtResource("2_tdnmh")
+name = "Sheep"
+mesh = ExtResource("1_tdnmh")
+position = Vector3(0.087, 0, 0)
+scale = Vector3(0.8, 0.8, 0.8)
+packed_scene = ExtResource("2_hfta6")
+buy_amount = 500
+buy_limit = 1
+multiplier = 3
+description = "Sheep
+
+Cost: $500
+
+3x Multiplier"
+metadata/_custom_type_script = "uid://bxuh7rgq1d4jc"

@@ -1,0 +1,128 @@
+[gd_scene load_steps=14 format=4 uid="uid://b8uq0lo2tx1kl"]
+
+[ext_resource type="ArrayMesh" uid="uid://cdni5k2dpbeel" path="res://models/icons/Money.vox" id="1_lvvax"]
+[ext_resource type="Script" uid="uid://ywm2i0jh85j5" path="res://scenes/ui/money_ui/money_ui.gd" id="1_o5np8"]
+[ext_resource type="Shader" uid="uid://wh1xtwgoh3sr" path="res://shaders/outline.gdshader" id="2_o5np8"]
+[ext_resource type="Shader" uid="uid://3ypus5nff1al" path="res://shaders/grass_sway.gdshader" id="3_u2wx1"]
+[ext_resource type="Script" uid="uid://3ev7v0a8wn55" path="res://addons/MagicaVoxel_Importer_with_Extensions/framed_mesh_instance.gd" id="5_16g3l"]
+[ext_resource type="MeshLibrary" uid="uid://cny55vq5rp28d" path="res://models/icons/UI.vox" id="6_16g3l"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h1fwh"]
+render_priority = 0
+shader = ExtResource("2_o5np8")
+shader_parameter/sway_strength = 0.0
+shader_parameter/sway_speed = 1.5
+shader_parameter/wind_direction = Vector3(1, 0, 0)
+shader_parameter/grass_height = 1.0
+shader_parameter/variation_scale = 5.0
+shader_parameter/color = Color(0, 0, 0, 1)
+shader_parameter/thickness = 0.01
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_16g3l"]
+resource_local_to_scene = true
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_h1fwh")
+shader = ExtResource("3_u2wx1")
+shader_parameter/sway_strength = 0.0
+shader_parameter/sway_speed = 1.5
+shader_parameter/wind_direction = Vector3(1, 0, 0)
+shader_parameter/grass_height = 1.0
+shader_parameter/variation_scale = 5.0
+shader_parameter/emission = false
+shader_parameter/custom_color = false
+shader_parameter/color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_80h5v"]
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_t3jdp"]
+_surfaces = [{
+"aabb": AABB(-0.1, 0.1, -0.1, 0.3, 0.7, 0.1),
+"attribute_data": PackedByteArray("////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////"),
+"format": 34359738383,
+"material": SubResource("StandardMaterial3D_80h5v"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 204,
+"vertex_data": PackedByteArray("zczMvZqZmT7NzMy9zczMPZqZmT7NzMy9zczMPZqZmT4AAAAAzczMPZqZmT4AAAAAzczMvZqZmT4AAAAAzczMvZqZmT7NzMy9AAAAAAAAAD/NzMy9zcxMPgAAAD/NzMy9zcxMPgAAAD8AAAAAzcxMPgAAAD8AAAAAAAAAAAAAAD8AAAAAAAAAAAAAAD/NzMy9zczMvTMzMz/NzMy9AAAAADMzMz/NzMy9AAAAADMzMz8AAAAAAAAAADMzMz8AAAAAzczMvTMzMz8AAAAAzczMvTMzMz/NzMy9zczMPTMzMz/NzMy9zcxMPjMzMz/NzMy9zcxMPjMzMz8AAAAAzcxMPjMzMz8AAAAAzczMPTMzMz8AAAAAzczMPTMzMz/NzMy9AAAAAM3MTD/NzMy9zczMPc3MTD/NzMy9zczMPc3MTD8AAAAAzczMPc3MTD8AAAAAAAAAAM3MTD8AAAAAAAAAAM3MTD/NzMy9zczMPc3MzD0AAAAAzczMPc3MzD3NzMy9AAAAAM3MzD3NzMy9AAAAAM3MzD3NzMy9AAAAAM3MzD0AAAAAzczMPc3MzD0AAAAAAAAAAM3MTD4AAAAAAAAAAM3MTD7NzMy9zczMvc3MTD7NzMy9zczMvc3MTD7NzMy9zczMvc3MTD4AAAAAAAAAAM3MTD4AAAAAzcxMPs3MTD4AAAAAzcxMPs3MTD7NzMy9zczMPc3MTD7NzMy9zczMPc3MTD7NzMy9zczMPc3MTD4AAAAAzcxMPs3MTD4AAAAAzczMPc3MzD4AAAAAzczMPc3MzD7NzMy9zczMvc3MzD7NzMy9zczMvc3MzD7NzMy9zczMvc3MzD4AAAAAzczMPc3MzD4AAAAAzcxMPpqZGT8AAAAAzcxMPpqZGT/NzMy9AAAAAJqZGT/NzMy9AAAAAJqZGT/NzMy9AAAAAJqZGT8AAAAAzcxMPpqZGT8AAAAAzczMvZqZmT7NzMy9zczMvZqZmT4AAAAAzczMvc3MTD4AAAAAzczMvc3MTD4AAAAAzczMvc3MTD7NzMy9zczMvZqZmT7NzMy9zczMvTMzMz/NzMy9zczMvTMzMz8AAAAAzczMvc3MzD4AAAAAzczMvc3MzD4AAAAAzczMvc3MzD7NzMy9zczMvTMzMz/NzMy9AAAAAM3MTD7NzMy9AAAAAM3MTD4AAAAAAAAAAM3MzD0AAAAAAAAAAM3MzD0AAAAAAAAAAM3MzD3NzMy9AAAAAM3MTD7NzMy9AAAAAM3MTD/NzMy9AAAAAM3MTD8AAAAAAAAAADMzMz8AAAAAAAAAADMzMz8AAAAAAAAAADMzMz/NzMy9AAAAAM3MTD/NzMy9zczMPc3MzD7NzMy9zczMPc3MzD4AAAAAzczMPZqZmT4AAAAAzczMPZqZmT4AAAAAzczMPZqZmT7NzMy9zczMPc3MzD7NzMy9AAAAAJqZGT/NzMy9AAAAAAAAAD/NzMy9AAAAAAAAAD8AAAAAAAAAAAAAAD8AAAAAAAAAAJqZGT8AAAAAAAAAAJqZGT/NzMy9zczMPc3MTD7NzMy9zczMPc3MzD3NzMy9zczMPc3MzD0AAAAAzczMPc3MzD0AAAAAzczMPc3MTD4AAAAAzczMPc3MTD7NzMy9zczMPc3MTD/NzMy9zczMPTMzMz/NzMy9zczMPTMzMz8AAAAAzczMPTMzMz8AAAAAzczMPc3MTD8AAAAAzczMPc3MTD/NzMy9zcxMPgAAAD/NzMy9zcxMPs3MTD7NzMy9zcxMPs3MTD4AAAAAzcxMPs3MTD4AAAAAzcxMPgAAAD8AAAAAzcxMPgAAAD/NzMy9zcxMPjMzMz/NzMy9zcxMPpqZGT/NzMy9zcxMPpqZGT8AAAAAzcxMPpqZGT8AAAAAzcxMPjMzMz8AAAAAzcxMPjMzMz/NzMy9AAAAAM3MzD0AAAAAAAAAAJqZmT4AAAAAzczMPZqZmT4AAAAAzczMPZqZmT4AAAAAzczMPc3MzD0AAAAAAAAAAM3MzD0AAAAAzczMvc3MTD4AAAAAzczMvZqZmT4AAAAAAAAAAJqZmT4AAAAAAAAAAJqZmT4AAAAAAAAAAM3MTD4AAAAAzczMvc3MTD4AAAAAzczMPc3MTD4AAAAAzczMPQAAAD8AAAAAzcxMPgAAAD8AAAAAzcxMPgAAAD8AAAAAzcxMPs3MTD4AAAAAzczMPc3MTD4AAAAAzczMvc3MzD4AAAAAzczMvQAAAD8AAAAAzczMPQAAAD8AAAAAzczMPQAAAD8AAAAAzczMPc3MzD4AAAAAzczMvc3MzD4AAAAAzczMvQAAAD8AAAAAzczMvTMzMz8AAAAAAAAAADMzMz8AAAAAAAAAADMzMz8AAAAAAAAAAAAAAD8AAAAAzczMvQAAAD8AAAAAAAAAAJqZGT8AAAAAAAAAADMzMz8AAAAAzcxMPjMzMz8AAAAAzcxMPjMzMz8AAAAAzcxMPpqZGT8AAAAAAAAAAJqZGT8AAAAAAAAAADMzMz8AAAAAAAAAAM3MTD8AAAAAzczMPc3MTD8AAAAAzczMPc3MTD8AAAAAzczMPTMzMz8AAAAAAAAAADMzMz8AAAAAzczMPZqZmT7NzMy9AAAAAJqZmT7NzMy9AAAAAM3MzD3NzMy9AAAAAM3MzD3NzMy9zczMPc3MzD3NzMy9zczMPZqZmT7NzMy9AAAAAJqZmT7NzMy9zczMvZqZmT7NzMy9zczMvc3MTD7NzMy9zczMvc3MTD7NzMy9AAAAAM3MTD7NzMy9AAAAAJqZmT7NzMy9zcxMPgAAAD/NzMy9zczMPQAAAD/NzMy9zczMPc3MTD7NzMy9zczMPc3MTD7NzMy9zcxMPs3MTD7NzMy9zcxMPgAAAD/NzMy9zczMPQAAAD/NzMy9zczMvQAAAD/NzMy9zczMvc3MzD7NzMy9zczMvc3MzD7NzMy9zczMPc3MzD7NzMy9zczMPQAAAD/NzMy9AAAAADMzMz/NzMy9zczMvTMzMz/NzMy9zczMvQAAAD/NzMy9zczMvQAAAD/NzMy9AAAAAAAAAD/NzMy9AAAAADMzMz/NzMy9zcxMPjMzMz/NzMy9AAAAADMzMz/NzMy9AAAAAJqZGT/NzMy9AAAAAJqZGT/NzMy9zcxMPpqZGT/NzMy9zcxMPjMzMz/NzMy9zczMPc3MTD/NzMy9AAAAAM3MTD/NzMy9AAAAADMzMz/NzMy9AAAAADMzMz/NzMy9zczMPTMzMz/NzMy9zczMPc3MTD/NzMy9/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA")
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_umil1"]
+resource_local_to_scene = true
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_h1fwh")
+shader = ExtResource("3_u2wx1")
+shader_parameter/sway_strength = 0.0
+shader_parameter/sway_speed = 1.5
+shader_parameter/wind_direction = Vector3(1, 0, 0)
+shader_parameter/grass_height = 1.0
+shader_parameter/variation_scale = 5.0
+shader_parameter/emission = false
+shader_parameter/custom_color = true
+shader_parameter/color = Color(0, 0.596078, 0.862745, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ko75i"]
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_mg3hj"]
+_surfaces = [{
+"aabb": AABB(-0.1, 0.2, -0.1, 0.3, 0.5, 0.1),
+"attribute_data": PackedByteArray("////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////"),
+"format": 34359738383,
+"material": SubResource("StandardMaterial3D_ko75i"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 96,
+"vertex_data": PackedByteArray("AAAAAJqZmT7NzMy9zczMPZqZmT7NzMy9zczMPZqZmT4AAAAAzczMPZqZmT4AAAAAAAAAAJqZmT4AAAAAAAAAAJqZmT7NzMy9zczMvTMzMz/NzMy9zcxMPjMzMz/NzMy9zcxMPjMzMz8AAAAAzcxMPjMzMz8AAAAAzczMvTMzMz8AAAAAzczMvTMzMz/NzMy9zcxMPs3MTD4AAAAAzcxMPs3MTD7NzMy9zczMvc3MTD7NzMy9zczMvc3MTD7NzMy9zczMvc3MTD4AAAAAzcxMPs3MTD4AAAAAzczMPZqZGT8AAAAAzczMPZqZGT/NzMy9AAAAAJqZGT/NzMy9AAAAAJqZGT/NzMy9AAAAAJqZGT8AAAAAzczMPZqZGT8AAAAAzczMvTMzMz/NzMy9zczMvTMzMz8AAAAAzczMvc3MTD4AAAAAzczMvc3MTD4AAAAAzczMvc3MTD7NzMy9zczMvTMzMz/NzMy9zczMPZqZGT/NzMy9zczMPZqZGT8AAAAAzczMPZqZmT4AAAAAzczMPZqZmT4AAAAAzczMPZqZmT7NzMy9zczMPZqZGT/NzMy9AAAAAJqZGT/NzMy9AAAAAJqZmT7NzMy9AAAAAJqZmT4AAAAAAAAAAJqZmT4AAAAAAAAAAJqZGT8AAAAAAAAAAJqZGT/NzMy9zcxMPjMzMz/NzMy9zcxMPs3MTD7NzMy9zcxMPs3MTD4AAAAAzcxMPs3MTD4AAAAAzcxMPjMzMz8AAAAAzcxMPjMzMz/NzMy9zczMvc3MTD4AAAAAzczMvZqZmT4AAAAAzcxMPpqZmT4AAAAAzcxMPpqZmT4AAAAAzcxMPs3MTD4AAAAAzczMvc3MTD4AAAAAzczMvZqZmT4AAAAAzczMvTMzMz8AAAAAAAAAADMzMz8AAAAAAAAAADMzMz8AAAAAAAAAAJqZmT4AAAAAzczMvZqZmT4AAAAAzczMPZqZmT4AAAAAzczMPTMzMz8AAAAAzcxMPjMzMz8AAAAAzcxMPjMzMz8AAAAAzcxMPpqZmT4AAAAAzczMPZqZmT4AAAAAAAAAAJqZGT8AAAAAAAAAADMzMz8AAAAAzczMPTMzMz8AAAAAzczMPTMzMz8AAAAAzczMPZqZGT8AAAAAAAAAAJqZGT8AAAAAzcxMPpqZmT7NzMy9zczMvZqZmT7NzMy9zczMvc3MTD7NzMy9zczMvc3MTD7NzMy9zcxMPs3MTD7NzMy9zcxMPpqZmT7NzMy9AAAAADMzMz/NzMy9zczMvTMzMz/NzMy9zczMvZqZmT7NzMy9zczMvZqZmT7NzMy9AAAAAJqZmT7NzMy9AAAAADMzMz/NzMy9zcxMPjMzMz/NzMy9zczMPTMzMz/NzMy9zczMPZqZmT7NzMy9zczMPZqZmT7NzMy9zcxMPpqZmT7NzMy9zcxMPjMzMz/NzMy9zczMPTMzMz/NzMy9AAAAADMzMz/NzMy9AAAAAJqZGT/NzMy9AAAAAJqZGT/NzMy9zczMPZqZGT/NzMy9zczMPTMzMz/NzMy9/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA")
+}]
+
+[node name="MoneyUI" type="Node3D"]
+script = ExtResource("1_o5np8")
+
+[node name="Money" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 0, 0.05)
+mesh = ExtResource("1_lvvax")
+surface_material_override/0 = SubResource("ShaderMaterial_16g3l")
+
+[node name="Money Sign" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0.5, 0.13, 0)
+mesh = SubResource("ArrayMesh_t3jdp")
+surface_material_override/0 = SubResource("ShaderMaterial_umil1")
+script = ExtResource("5_16g3l")
+frames = ExtResource("6_16g3l")
+current_frame = 10
+metadata/_custom_type_script = "uid://3ev7v0a8wn55"
+
+[node name="Digit0" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0.85, 0.13, 0)
+mesh = SubResource("ArrayMesh_mg3hj")
+surface_material_override/0 = SubResource("ShaderMaterial_umil1")
+script = ExtResource("5_16g3l")
+frames = ExtResource("6_16g3l")
+metadata/_custom_type_script = "uid://3ev7v0a8wn55"
+
+[node name="Digit1" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 1.14977, 0.13, 0)
+mesh = SubResource("ArrayMesh_mg3hj")
+surface_material_override/0 = SubResource("ShaderMaterial_umil1")
+script = ExtResource("5_16g3l")
+frames = ExtResource("6_16g3l")
+metadata/_custom_type_script = "uid://3ev7v0a8wn55"
+
+[node name="Digit2" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 1.45, 0.13, 0)
+mesh = SubResource("ArrayMesh_mg3hj")
+surface_material_override/0 = SubResource("ShaderMaterial_umil1")
+script = ExtResource("5_16g3l")
+frames = ExtResource("6_16g3l")
+metadata/_custom_type_script = "uid://3ev7v0a8wn55"
+
+[node name="Digit3" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 1.75, 0.13, 0)
+mesh = SubResource("ArrayMesh_mg3hj")
+surface_material_override/0 = SubResource("ShaderMaterial_umil1")
+script = ExtResource("5_16g3l")
+frames = ExtResource("6_16g3l")
+metadata/_custom_type_script = "uid://3ev7v0a8wn55"

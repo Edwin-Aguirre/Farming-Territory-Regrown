@@ -1,0 +1,46 @@
+[gd_scene load_steps=9 format=3 uid="uid://df4y40o57mn32"]
+
+[ext_resource type="ArrayMesh" uid="uid://cpxowto6lbkej" path="res://models/ui/UI Panel.vox" id="1_rv5mv"]
+[ext_resource type="Script" uid="uid://dkb3efe6illon" path="res://scenes/ui/pause_menu/pause_menu.gd" id="1_xtvdp"]
+[ext_resource type="Shader" uid="uid://wh1xtwgoh3sr" path="res://shaders/outline.gdshader" id="2_72v0q"]
+[ext_resource type="Shader" uid="uid://3ypus5nff1al" path="res://shaders/grass_sway.gdshader" id="3_nm1ec"]
+[ext_resource type="PackedScene" uid="uid://baw7q8pemqqjg" path="res://scenes/ui/title/title_ui.tscn" id="4_2mh1u"]
+[ext_resource type="PackedScene" uid="uid://23pqsp0rj060" path="res://scenes/ui/stats/stats_ui.tscn" id="6_xtvdp"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3vjjn"]
+render_priority = 0
+shader = ExtResource("2_72v0q")
+shader_parameter/sway_strength = 0.0
+shader_parameter/sway_speed = 1.5
+shader_parameter/wind_direction = Vector3(1, 0, 0)
+shader_parameter/grass_height = 1.0
+shader_parameter/variation_scale = 5.0
+shader_parameter/color = Color(0, 0, 0, 1)
+shader_parameter/thickness = 0.01
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w5tte"]
+resource_local_to_scene = true
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_3vjjn")
+shader = ExtResource("3_nm1ec")
+shader_parameter/sway_strength = 0.0
+shader_parameter/sway_speed = 1.5
+shader_parameter/wind_direction = Vector3(1, 0, 0)
+shader_parameter/grass_height = 1.0
+shader_parameter/variation_scale = 5.0
+shader_parameter/emission = false
+shader_parameter/custom_color = true
+shader_parameter/color = Color(0.239216, 0.239216, 0.239216, 1)
+
+[node name="Pause Menu" type="MeshInstance3D"]
+transparency = 0.5
+mesh = ExtResource("1_rv5mv")
+surface_material_override/0 = SubResource("ShaderMaterial_w5tte")
+script = ExtResource("1_xtvdp")
+
+[node name="Title UI" parent="." instance=ExtResource("4_2mh1u")]
+process_mode = 2
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.05, 2.95, 0.55)
+menu_type = "Pause Menu"
+
+[node name="Stats UI" parent="." instance=ExtResource("6_xtvdp")]

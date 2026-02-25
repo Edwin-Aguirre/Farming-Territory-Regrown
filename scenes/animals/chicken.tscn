@@ -1,0 +1,94 @@
+[gd_scene load_steps=11 format=3 uid="uid://lgqq7a2fqdoh"]
+
+[ext_resource type="ArrayMesh" uid="uid://cvq0jpl81i1hl" path="res://models/animals/Chicken.vox" id="1_u21h3"]
+[ext_resource type="Script" uid="uid://ds3q8qmye3afa" path="res://scenes/animals/animal_ai.gd" id="1_wthsh"]
+[ext_resource type="Shader" uid="uid://wh1xtwgoh3sr" path="res://shaders/outline.gdshader" id="2_wthsh"]
+[ext_resource type="Shader" uid="uid://3ypus5nff1al" path="res://shaders/grass_sway.gdshader" id="3_fdvt3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_a0ne5"]
+render_priority = 0
+shader = ExtResource("2_wthsh")
+shader_parameter/sway_strength = 0.0
+shader_parameter/sway_speed = 1.5
+shader_parameter/wind_direction = Vector3(1, 0, 0)
+shader_parameter/grass_height = 1.0
+shader_parameter/variation_scale = 5.0
+shader_parameter/color = Color(0, 0, 0, 1)
+shader_parameter/thickness = 0.01
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nc6fi"]
+resource_local_to_scene = true
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_a0ne5")
+shader = ExtResource("3_fdvt3")
+shader_parameter/sway_strength = 0.0
+shader_parameter/sway_speed = 1.5
+shader_parameter/wind_direction = Vector3(1, 0, 0)
+shader_parameter/grass_height = 1.0
+shader_parameter/variation_scale = 5.0
+shader_parameter/emission = false
+shader_parameter/custom_color = false
+shader_parameter/color = Color(0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_pfysl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimalMesh:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 1.5708, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_tue7c"]
+resource_name = "move"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimalMesh:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 1.5708, 0), Vector3(0, 1.5708, -0.0872665), Vector3(0, 1.5708, 0), Vector3(0, 1.5708, 0.0872665), Vector3(0, 1.5708, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7ugi3"]
+_data = {
+&"RESET": SubResource("Animation_pfysl"),
+&"move": SubResource("Animation_tue7c")
+}
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fdvt3"]
+size = Vector3(0.351379, 0.45166, 0.457794)
+
+[node name="Chicken" type="CharacterBody3D"]
+script = ExtResource("1_wthsh")
+
+[node name="AnimalMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(-1.81e-06, 0, 0.5, 0, 0.5, 0, -0.5, 0, -1.81e-06, 0.075, 0, 0)
+mesh = ExtResource("1_u21h3")
+surface_material_override/0 = SubResource("ShaderMaterial_nc6fi")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_7ugi3")
+}
+autoplay = "move"
+speed_scale = 1.5
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+avoidance_enabled = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0490417, 0.22583, -0.0252228)
+shape = SubResource("BoxShape3D_fdvt3")

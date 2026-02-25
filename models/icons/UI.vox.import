@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://cny55vq5rp28d"
+path="res://.godot/imported/UI.vox-9e0cd2a7454802ad4536d668995c951a.meshlib"
+
+[deps]
+
+source_file="res://models/icons/UI.vox"
+dest_files=["res://.godot/imported/UI.vox-9e0cd2a7454802ad4536d668995c951a.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

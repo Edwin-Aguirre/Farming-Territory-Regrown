@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AnimalData" load_steps=4 format=3 uid="uid://pm3rge76v0xv"]
+
+[ext_resource type="ArrayMesh" uid="uid://dxghbrvgyyvbu" path="res://models/animals/Pig.vox" id="1_wluj8"]
+[ext_resource type="PackedScene" uid="uid://daadxldj57nhf" path="res://scenes/animals/pig.tscn" id="2_cyvf2"]
+[ext_resource type="Script" uid="uid://bxuh7rgq1d4jc" path="res://resources/animal_data.gd" id="2_wluj8"]
+
+[resource]
+script = ExtResource("2_wluj8")
+name = "Pig"
+mesh = ExtResource("1_wluj8")
+position = Vector3(0.09, 0, 0)
+scale = Vector3(0.7, 0.7, 0.7)
+packed_scene = ExtResource("2_cyvf2")
+buy_amount = 3000
+buy_limit = 1
+multiplier = 5
+description = "Pig
+
+Cost: $3000
+
+5x Multiplier"
+metadata/_custom_type_script = "uid://bxuh7rgq1d4jc"

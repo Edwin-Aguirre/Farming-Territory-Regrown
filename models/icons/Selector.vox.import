@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://vlvm7gxqn4k7"
+path="res://.godot/imported/Selector.vox-5366b4d508135e2364b36d33f03c240a.meshlib"
+
+[deps]
+
+source_file="res://models/icons/Selector.vox"
+dest_files=["res://.godot/imported/Selector.vox-5366b4d508135e2364b36d33f03c240a.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

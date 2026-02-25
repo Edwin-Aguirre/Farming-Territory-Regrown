@@ -1,0 +1,93 @@
+[gd_scene load_steps=12 format=3 uid="uid://cyyjuwj1wumbq"]
+
+[ext_resource type="Shader" uid="uid://cyxtevbah6his" path="res://shaders/checkerboard.gdshader" id="2_e5e6x"]
+[ext_resource type="PackedScene" uid="uid://baw7q8pemqqjg" path="res://scenes/ui/title/title_ui.tscn" id="2_oyqm6"]
+[ext_resource type="FontFile" uid="uid://b3mldenomxyxw" path="res://fonts/Kenney Mini.ttf" id="3_mqyxq"]
+[ext_resource type="Shader" uid="uid://wh1xtwgoh3sr" path="res://shaders/outline.gdshader" id="4_4i01h"]
+[ext_resource type="Shader" uid="uid://3ypus5nff1al" path="res://shaders/grass_sway.gdshader" id="5_xvqxt"]
+
+[sub_resource type="Environment" id="Environment_nuqgq"]
+background_mode = 1
+background_color = Color(0.443137, 0.196078, 0.184314, 1)
+ambient_light_source = 3
+tonemap_mode = 2
+sdfgi_enabled = true
+sdfgi_bounce_feedback = 1.99
+sdfgi_min_cell_size = 1.0
+fog_light_color = Color(0.443137, 0.196078, 0.184314, 1)
+fog_height_density = 3.0969
+volumetric_fog_albedo = Color(0.443137, 0.196078, 0.184314, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_01j4y"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_abq4q"]
+render_priority = -1
+shader = ExtResource("2_e5e6x")
+shader_parameter/block_size = 0.10000000149012
+shader_parameter/time_scale = 0.010000000475
+shader_parameter/color_a = Color(0.7490196, 0.43529412, 0.2901961, 1)
+shader_parameter/color_b = Color(0.61960787, 0.34509805, 0.21960784, 1)
+
+[sub_resource type="TextMesh" id="TextMesh_auybw"]
+text = "Edwin Aguirre"
+font = ExtResource("3_mqyxq")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_t2s30"]
+render_priority = 0
+shader = ExtResource("4_4i01h")
+shader_parameter/sway_strength = 0.0
+shader_parameter/sway_speed = 1.5
+shader_parameter/wind_direction = Vector3(1, 0, 0)
+shader_parameter/grass_height = 1.0
+shader_parameter/variation_scale = 5.0
+shader_parameter/color = Color(0, 0, 0, 1)
+shader_parameter/thickness = 0.01
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7oose"]
+render_priority = 1
+next_pass = SubResource("ShaderMaterial_t2s30")
+shader = ExtResource("5_xvqxt")
+shader_parameter/sway_strength = 0.0
+shader_parameter/sway_speed = 1.5
+shader_parameter/wind_direction = Vector3(1, 0, 0)
+shader_parameter/grass_height = 1.0
+shader_parameter/variation_scale = 5.0
+shader_parameter/emission = false
+shader_parameter/custom_color = true
+shader_parameter/color = Color(1, 1, 1, 1)
+
+[node name="Title" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_nuqgq")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.642788, 0.766045, 0, -0.766045, 0.642788, 0, 3, 0)
+shadow_enabled = true
+shadow_normal_bias = 1.5
+shadow_blur = 0.0
+directional_shadow_split_1 = 0.025
+directional_shadow_max_distance = 10.0
+
+[node name="CameraRig" type="Node3D" parent="."]
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig"]
+transform = Transform3D(0.866025, -0.25, 0.433013, 0, 0.866025, 0.5, -0.5, -0.433013, 0.75, 7, 3.75, 10)
+projection = 1
+size = 20.0
+
+[node name="Title UI" parent="." instance=ExtResource("2_oyqm6")]
+
+[node name="Background" type="MeshInstance3D" parent="."]
+transform = Transform3D(30, 0, 0, 0, -1.3113416e-06, -30, 0, 30, -1.3113416e-06, 0, 0, -10)
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_01j4y")
+skeleton = NodePath("../WorldEnvironment")
+surface_material_override/0 = SubResource("ShaderMaterial_abq4q")
+
+[node name="Name" type="MeshInstance3D" parent="."]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 19, -8, 0)
+transparency = 0.85
+mesh = SubResource("TextMesh_auybw")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = SubResource("ShaderMaterial_7oose")

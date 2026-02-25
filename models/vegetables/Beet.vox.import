@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://bksy3udmgdtw4"
+path="res://.godot/imported/Beet.vox-864b90d76ad89ab7ab21f179488a00ce.meshlib"
+
+[deps]
+
+source_file="res://models/vegetables/Beet.vox"
+dest_files=["res://.godot/imported/Beet.vox-864b90d76ad89ab7ab21f179488a00ce.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

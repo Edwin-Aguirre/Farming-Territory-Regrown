@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://dh43ip6egex7l"
+path="res://.godot/imported/Carrot.vox-adb773374b6d25fecc06ae748d2332f3.meshlib"
+
+[deps]
+
+source_file="res://models/vegetables/Carrot.vox"
+dest_files=["res://.godot/imported/Carrot.vox-adb773374b6d25fecc06ae748d2332f3.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

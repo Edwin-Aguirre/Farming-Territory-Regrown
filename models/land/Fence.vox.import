@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://dg66dtl00q6kx"
+path="res://.godot/imported/Fence.vox-186164353b5935cf9ec6b4dff1a2c04f.meshlib"
+
+[deps]
+
+source_file="res://models/land/Fence.vox"
+dest_files=["res://.godot/imported/Fence.vox-186164353b5935cf9ec6b4dff1a2c04f.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false

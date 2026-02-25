@@ -1,0 +1,17 @@
+[remap]
+
+importer="MagicaVoxel.With.Extensions.To.MeshLibrary"
+type="MeshLibrary"
+uid="uid://be0ul73i88rls"
+path="res://.godot/imported/Red Pepper.vox-9719fe6d6b2cd09fa47e23d62ba0ff3a.meshlib"
+
+[deps]
+
+source_file="res://models/vegetables/Red Pepper.vox"
+dest_files=["res://.godot/imported/Red Pepper.vox-9719fe6d6b2cd09fa47e23d62ba0ff3a.meshlib"]
+
+[params]
+
+Scale=0.1
+GreedyMeshGenerator=true
+SnapToGround=false
